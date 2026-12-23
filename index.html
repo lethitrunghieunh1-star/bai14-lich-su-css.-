@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 14 - Lịch sử CSS</title>
+  <style>
+    :root {
+      --bg-page: #f4f7fa;
+      --card-bg: #e3f4f8;
+      --border-color: #1ea8be;
+      --heading-color: #9e1b2d;
+      --text-color: #16659c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bg-page);
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .css-history-card {
+      width: 100%;
+      max-width: 780px;
+      background: var(--card-bg);
+      border: 2.5px solid var(--border-color);
+      border-radius: 6px;
+      padding: 26px 34px;
+      box-shadow: 0 10px 28px rgba(22, 101, 156, 0.08);
+    }
+
+    .css-history-card h1 {
+      margin: 0 0 16px;
+      color: var(--heading-color);
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .css-history-card p {
+      margin: 0;
+      color: var(--text-color);
+      font-size: clamp(17px, 2.2vw, 22px);
+      line-height: 1.6;
+    }
+
+    .css-history-card i {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <main class="css-history-card">
+    <h1>Lịch sử CSS</h1>
+    <p>
+      Ý tưởng của CSS do kĩ sư <i>Håkon Wium Lie</i>, người Na Uy, thiết lập năm 1994 trong khi
+      làm việc với <i>Tim Berners-Lee</i> tại viện hạt nhân CERN.
+    </p>
+  </main>
+</body>
+</html>
